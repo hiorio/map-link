@@ -1,0 +1,30 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@/assets/*": [
+        "./assets/*"
+      ]
+    }
+  },
+  "include": [
+    "src/app/**/*.ts",
+    "src/app/**/*.tsx",
+    "src/api/**/*.ts",
+    "src/components/Button.tsx",
+    "src/components/Place*.tsx",
+    "src/components/Screen.tsx",
+    "src/constants/colors.ts",
+    "src/data/**/*.ts",
+    "src/data/**/*.tsx",
+    "src/services/**/*.ts",
+    "src/store/**/*.ts",
+    "src/types/**/*.ts",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}
